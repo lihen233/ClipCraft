@@ -1,0 +1,8 @@
+.DS_Store
+
+# SwiftPM / build artifacts
+.build/
+.swiftpm/
+*.xcodeproj/
+dist/
+*.app/

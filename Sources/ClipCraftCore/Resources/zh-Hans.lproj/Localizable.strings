@@ -1,0 +1,94 @@
+/* Menu bar */
+"menu.open_picker" = "打开面板";
+"menu.accessibility_needed" = "直接粘贴需要辅助功能权限…";
+"menu.accessibility_needed_description" = "需要辅助功能权限";
+"menu.settings" = "设置…";
+"menu.clear_history" = "清空历史记录";
+"menu.quit" = "退出 ClipCraft";
+"status.tooltip.accessibility_needed" = "ClipCraft — 直接粘贴需要辅助功能权限";
+
+/* Notices */
+"notice.merged_duplicate" = "已保存并合并重复记录。";
+"notice.copied_missing_accessibility" = "已复制到剪贴板。授予辅助功能权限以启用直接粘贴。";
+"notice.open_settings_action" = "打开设置";
+"notice.open_settings_help" = "打开系统设置 → 隐私与安全性 → 辅助功能";
+"notice.dismiss_help" = "关闭提示";
+"notice.copied" = "已复制到剪贴板。";
+
+/* Picker */
+"picker.search_placeholder" = "搜索剪贴记录（文本、图片、尺寸）…";
+"picker.clear_search_help" = "清除搜索";
+"picker.cancel_edit_help" = "取消编辑 (Esc)";
+"picker.dismiss_help" = "关闭面板 (Esc)";
+"picker.context.direct_paste" = "直接粘贴";
+"picker.context.copy_only" = "仅复制";
+"picker.context.edit" = "编辑记录";
+"picker.context.delete" = "删除记录";
+"picker.empty_search.title" = "没有匹配的记录";
+"picker.empty_search.action" = "清除搜索";
+"picker.empty_history.title" = "暂无剪贴记录";
+"picker.empty_history.subtitle" = "在任意位置复制文本或图片即可生成历史记录。";
+"picker.footer.cancel" = "取消";
+"picker.footer.save" = "保存";
+"picker.footer.save_and_paste" = "保存并粘贴";
+"picker.footer.paste" = "粘贴";
+"picker.footer.copy" = "复制";
+"picker.footer.option_click_keycap" = "⌥点击";
+"picker.footer.edit" = "编辑";
+"picker.footer.delete" = "删除";
+"picker.clip_count.singular" = "%d 条";
+"picker.clip_count.plural" = "%d 条";
+
+/* Clip Row & Inline Editor */
+"row.activate_help" = "点击直接粘贴 · ⌥+点击仅复制";
+"row.edit_help" = "编辑记录 (⌘E)";
+"row.delete_help" = "删除记录 (⌘⌫)";
+"row.image_title_format" = "图片 · %@";
+"row.timestamp.just_now" = "刚刚";
+"editor.cancel" = "取消";
+"editor.cancel_help" = "放弃更改 (Esc)";
+"editor.save" = "保存";
+"editor.save_help" = "原地保存记录 (⌘Enter)";
+"editor.save_and_paste" = "保存并粘贴";
+"editor.save_and_paste_help" = "保存并直接粘贴 (⇧⌘Enter)";
+
+/* Settings */
+"settings.window_title" = "ClipCraft 设置";
+"settings.global_shortcut" = "全局快捷键";
+"settings.launch_at_login" = "开机启动";
+"settings.launch_at_login_error" = "无法更新开机启动设置，请确认 ClipCraft 正从 ClipCraft.app 运行。";
+"settings.language" = "语言";
+"settings.language.follow_system" = "跟随系统";
+"settings.history_limit" = "历史记录上限";
+"settings.history_limit_unit" = "条";
+"settings.close_picker_after_paste" = "粘贴后关闭面板";
+"settings.close_picker_after_paste_description" = "关闭后，直接粘贴和仅复制会保持面板显示，方便连续操作。";
+"settings.accessibility_permission" = "辅助功能权限";
+"settings.accessibility_granted" = "已授权";
+"settings.accessibility_not_granted" = "未授权";
+"settings.accessibility_description" = "直接粘贴需要此权限，“仅复制”仍可正常使用。";
+"settings.open_accessibility" = "打开辅助功能设置";
+
+/* Shortcut Recorder */
+"shortcut.validation_hint" = "请配合 ⌘、⌥ 或 ⌃";
+"shortcut.type_prompt" = "请按下快捷键…";
+"shortcut.recording_help" = "请按下包含 ⌘、⌥ 或 ⌃ 的组合键（按 Esc 取消）";
+"shortcut.idle_help" = "点击录制新的全局快捷键";
+
+/* Export */
+"notice.saved_file_format" = "已保存 %@";
+"notice.sent_as_file" = "已以文件粘贴。";
+"notice.file_ready_missing_accessibility" = "文件已放入剪贴板。授予辅助功能权限即可粘贴。";
+"picker.context.send_as_file" = "以文件发送";
+"picker.context.save_as_txt" = "保存为 TXT";
+"settings.export_folder" = "导出目录";
+"settings.export_folder_choose" = "选择…";
+"settings.export_folder_use_downloads" = "使用“下载”";
+"settings.keep_copy_when_sending" = "以文件发送时也保留副本";
+"settings.keep_copy_when_sending_description" = "关闭时，发送的文件会写入临时目录，不占用导出目录。";
+"settings.reveal_in_finder_after_export" = "导出后在 Finder 中显示";
+"export.error.clip_not_found" = "该记录已不存在。";
+"export.error.non_plain_text" = "只能导出纯文本记录。";
+"export.error.folder_unresolved" = "无法确定导出目录。";
+"export.error.folder_unavailable_format" = "无法写入 %@。";
+"export.error.write_failed_format" = "无法将文件保存到 %@。";

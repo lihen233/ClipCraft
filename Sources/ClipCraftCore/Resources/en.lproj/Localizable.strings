@@ -1,0 +1,94 @@
+/* Menu bar */
+"menu.open_picker" = "Open Picker";
+"menu.accessibility_needed" = "Accessibility Needed for Direct Paste…";
+"menu.accessibility_needed_description" = "Accessibility permission required";
+"menu.settings" = "Settings…";
+"menu.clear_history" = "Clear History";
+"menu.quit" = "Quit ClipCraft";
+"status.tooltip.accessibility_needed" = "ClipCraft — Accessibility permission needed for Direct Paste";
+
+/* Notices */
+"notice.merged_duplicate" = "Saved and merged duplicate Clip.";
+"notice.copied_missing_accessibility" = "Copied to clipboard. Grant Accessibility for Direct Paste.";
+"notice.open_settings_action" = "Open Settings";
+"notice.open_settings_help" = "Open System Settings → Privacy & Security → Accessibility";
+"notice.dismiss_help" = "Dismiss notice";
+"notice.copied" = "Copied to clipboard.";
+
+/* Picker */
+"picker.search_placeholder" = "Search Clips (text, image, dimensions)…";
+"picker.clear_search_help" = "Clear search";
+"picker.cancel_edit_help" = "Cancel Edit (Esc)";
+"picker.dismiss_help" = "Dismiss Picker (Esc)";
+"picker.context.direct_paste" = "Direct Paste";
+"picker.context.copy_only" = "Copy Only";
+"picker.context.edit" = "Edit Clip";
+"picker.context.delete" = "Delete Clip";
+"picker.empty_search.title" = "No matching Clips";
+"picker.empty_search.action" = "Clear Search";
+"picker.empty_history.title" = "No Clips yet";
+"picker.empty_history.subtitle" = "Copy text or images anywhere to build your History.";
+"picker.footer.cancel" = "Cancel";
+"picker.footer.save" = "Save";
+"picker.footer.save_and_paste" = "Save & Paste";
+"picker.footer.paste" = "Paste";
+"picker.footer.copy" = "Copy";
+"picker.footer.option_click_keycap" = "⌥Click";
+"picker.footer.edit" = "Edit";
+"picker.footer.delete" = "Delete";
+"picker.clip_count.singular" = "%d Clip";
+"picker.clip_count.plural" = "%d Clips";
+
+/* Clip Row & Inline Editor */
+"row.activate_help" = "Click for Direct Paste · ⌥+Click for Copy Only";
+"row.edit_help" = "Edit Clip (⌘E)";
+"row.delete_help" = "Delete Clip (⌘⌫)";
+"row.image_title_format" = "Image · %@";
+"row.timestamp.just_now" = "Just now";
+"editor.cancel" = "Cancel";
+"editor.cancel_help" = "Discard changes (Esc)";
+"editor.save" = "Save";
+"editor.save_help" = "Save Clip in place (⌘Enter)";
+"editor.save_and_paste" = "Save & Paste";
+"editor.save_and_paste_help" = "Save and Direct Paste (⇧⌘Enter)";
+
+/* Settings */
+"settings.window_title" = "ClipCraft Settings";
+"settings.global_shortcut" = "Global Shortcut";
+"settings.launch_at_login" = "Launch at Login";
+"settings.launch_at_login_error" = "Could not update Launch at Login. Ensure ClipCraft is running from ClipCraft.app.";
+"settings.language" = "Language";
+"settings.language.follow_system" = "Follow System";
+"settings.history_limit" = "History Capacity Limit";
+"settings.history_limit_unit" = "Clips";
+"settings.close_picker_after_paste" = "Close Picker After Paste";
+"settings.close_picker_after_paste_description" = "When off, Direct Paste and Copy Only keep the Picker visible for consecutive Clips.";
+"settings.accessibility_permission" = "Accessibility Permission";
+"settings.accessibility_granted" = "Granted";
+"settings.accessibility_not_granted" = "Not Granted";
+"settings.accessibility_description" = "Required for Direct Paste. Copy Only remains available.";
+"settings.open_accessibility" = "Open Accessibility Settings";
+
+/* Shortcut Recorder */
+"shortcut.validation_hint" = "Add ⌘, ⌥, or ⌃";
+"shortcut.type_prompt" = "Type shortcut…";
+"shortcut.recording_help" = "Press a key combination with ⌘, ⌥, or ⌃ (Esc to cancel)";
+"shortcut.idle_help" = "Click to record a new global shortcut";
+
+/* Export */
+"notice.saved_file_format" = "Saved %@";
+"notice.sent_as_file" = "Pasted as a file.";
+"notice.file_ready_missing_accessibility" = "File ready on the clipboard. Grant Accessibility to paste it.";
+"picker.context.send_as_file" = "Send as File";
+"picker.context.save_as_txt" = "Save as TXT";
+"settings.export_folder" = "Export Folder";
+"settings.export_folder_choose" = "Choose…";
+"settings.export_folder_use_downloads" = "Use Downloads";
+"settings.keep_copy_when_sending" = "Also Keep a Copy When Sending";
+"settings.keep_copy_when_sending_description" = "When off, sent files go to a temporary folder instead of the Export Folder.";
+"settings.reveal_in_finder_after_export" = "Reveal in Finder After Export";
+"export.error.clip_not_found" = "That Clip is no longer available.";
+"export.error.non_plain_text" = "Only plain-text Clips can be exported.";
+"export.error.folder_unresolved" = "Could not resolve the Export Folder.";
+"export.error.folder_unavailable_format" = "Could not write to %@.";
+"export.error.write_failed_format" = "Could not save the file to %@.";

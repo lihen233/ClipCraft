@@ -1,0 +1,47 @@
+name: Release
+
+on:
+  push:
+    tags:
+      - 'v*'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build-and-release:
+    runs-on: macos-15
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Run checks and bundle
+        run: ./scripts/check.sh --bundle
+
+      - name: Package release (.dmg and .zip)
+        run: ./scripts/package-release.sh
+
+      - name: Upload build artifacts
+        uses: actions/upload-artifact@v4
+        with:
+          name: ClipCraft-macos-arm64
+          path: |
+            dist/ClipCraft-*.dmg
+            dist/ClipCraft-*.zip
+
+      - name: Create GitHub Release
+        if: startsWith(github.ref, 'refs/tags/v')
+        uses: softprops/action-gh-release@v2
+        with:
+          files: |
+            dist/ClipCraft-*.dmg
+            dist/ClipCraft-*.zip
+          body: |
+            ### Requirements
+            - macOS 14.0 or later (Apple silicon)
+
+            ### Installation
+            1. Download `ClipCraft-*.dmg`, open it, and drag **ClipCraft.app** to **Applications**.
+            2. **First launch (unsigned / unnotarized build):** This app is ad-hoc signed without an Apple Developer ID certificate, so macOS Gatekeeper will block it on first launch. Open **System Settings → Privacy & Security** and click **Open Anyway** (or run `xattr -cr /Applications/ClipCraft.app` in Terminal).
+            3. Grant **Accessibility** permission when prompted (**System Settings → Privacy & Security → Accessibility**) so Direct Paste can synthesize `⌘V`. *(When upgrading over an older ad-hoc build, you may need to toggle or re-grant Accessibility permission.)*
