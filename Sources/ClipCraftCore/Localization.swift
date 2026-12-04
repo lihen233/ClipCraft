@@ -261,9 +261,19 @@ public struct ClipCraftStrings: Equatable, Sendable {
 
     private static func lprojBundle(for language: ResolvedLanguage) -> Bundle? {
         let container = resourceBundle()
-        guard let path = container.path(forResource: language.lprojName, ofType: "lproj") else {
+        guard let resourceURL = container.resourceURL,
+              let entries = try? FileManager.default.contentsOfDirectory(atPath: resourceURL.path) else {
             return nil
         }
-        return Bundle(path: path)
+        // SwiftPM lowercases localization directory names when it builds the resource
+        // bundle (zh-Hans.lproj becomes zh-hans.lproj), and Bundle lookups are
+        // case-sensitive, so resolve the directory by name case-insensitively.
+        let expectedName = "\(language.lprojName).lproj"
+        guard let directoryName = entries.first(where: {
+            $0.caseInsensitiveCompare(expectedName) == .orderedSame
+        }) else {
+            return nil
+        }
+        return Bundle(path: resourceURL.appendingPathComponent(directoryName).path)
     }
 }
